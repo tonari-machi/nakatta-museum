@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>なかった博物館</title><meta name="description" content="夜だけ開く、架空の収蔵品の博物館。すべて架空で、AIが制作しています。">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#17332f;--rail:#2c4d47;--paper:#ebe6d6;--ink:#232622;--lamp:#efc562;--dim:#a9beb7}
+*{box-sizing:border-box}body{margin:0;background:var(--wall);color:var(--paper);font:400 16px/1.9 "Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif}
+a{color:inherit}main{max-width:980px;margin:auto;padding:0 20px 60px}
+header{max-width:980px;margin:auto;padding:44px 20px 30px}h1{font-size:clamp(30px,8vw,54px);font-weight:600;margin:0;line-height:1.3}
+header p{margin:8px 0 0;color:var(--dim)}h2{font-size:22px;font-weight:600;margin:52px 0 0;padding-bottom:8px;border-bottom:3px solid var(--rail)}
+.item{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:center;padding:36px 0;scroll-margin-top:16px}
+.item:nth-child(odd) .pic{order:2}.pic{background:radial-gradient(ellipse at 50% 20%,rgba(239,197,98,.20),transparent 68%)}
+.pic img{display:block;width:100%;max-width:400px;margin:auto}.away img{visibility:hidden}.away{outline:2px dashed var(--rail);outline-offset:-14px}
+.card{background:var(--paper);color:var(--ink);padding:22px 24px}.card h3{margin:0 0 4px;font-size:21px;line-height:1.5;font-weight:600}
+.card small{display:block;font-size:14px;color:#5a6058}.card p{margin:12px 0 0;overflow-wrap:anywhere}.note{border-top:1px solid #b9b39d;padding-top:10px;font-size:15px}
+.rel a{display:inline-block;padding:6px 10px 6px 0}.map{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:0;margin-top:24px}
+.map a,.map span{border:2px solid var(--dim);margin:-1px;min-height:96px;padding:12px;text-decoration:none;position:relative}
+.map a::after{content:"";position:absolute;bottom:-3px;left:40%;width:30px;height:4px;background:var(--wall);z-index:1}.map span{color:var(--dim)}
+a:focus-visible{outline:3px solid var(--lamp);outline-offset:3px}
+.shut{min-height:60vh;display:grid;place-content:center;justify-items:center;text-align:center}.sign{background:var(--paper);color:var(--ink);padding:14px 40px;font-size:30px;font-weight:600}
+footer{max-width:980px;margin:auto;padding:24px 20px 50px;color:var(--dim);font-size:14px}
+@media(max-width:680px){.item{grid-template-columns:minmax(0,1fr);gap:14px;padding:28px 0}.item:nth-child(odd) .pic{order:0}.pic img{max-width:300px}}
+</style></head><body>
+<header><h1>なかった博物館</h1><p id="hours">開館 十八時〜翌五時</p></header><main id="m"></main>
+<footer>架空の展示です。AIが制作しています。実在の人物、団体、出来事とは関係ありません。</footer>
+<script>
+const m=document.getElementById('m');
+const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+let shown='';
+function draw(d){
+ const h=new Date().getHours(),open=!d.closed&&(d.preview||h>=18||h<5),k=d.closed?'c':open?'o':'d';
+ if(k===shown)return;shown=k;m.replaceChildren();
+ if(!open){const s=el('div',null,'shut');s.append(el('div',d.closed?'閉館しました':'準備中','sign'));
+  const l=d.lost&&d.lost[d.lost.length-1];if(!d.closed&&l)s.append(el('p','昨夜の忘れ物'),el('strong',l.name),el('p',l.text));m.append(s);return}
+ const by={};d.items.forEach(i=>by[i.id]=i);
+ m.append(el('h2','館内図'));const map=el('div',null,'map');
+ d.rooms.forEach(r=>{const a=el(r.entrance?'a':'span',r.name);if(r.entrance)a.href='#'+r.id;map.append(a)});m.append(map);
+ d.rooms.filter(r=>r.entrance).forEach(r=>{const s=el('section');const t=el('h2',r.name);t.id=r.id;m.append(t,s);
+  const its=d.items.filter(i=>i.room===r.id).reverse();if(!its.length)s.append(el('p','展示替え中です。'));
+  its.forEach(i=>{const a=el('article',null,'item');a.id='i'+i.id;const out=i.status==='貸出中';
+   const p=el('div',null,'pic'+(out?' away':'')),g=el('img');g.src='art/'+i.id+'.svg';g.alt=out?'':i.name;g.width=g.height=400;g.loading='lazy';p.append(g);
+   const c=el('div',null,'card');c.append(el('h3',i.name),el('small',i.place+'、'+i.era));if(out)c.append(el('small','貸出中'));c.append(el('p',i.text));
+   if(i.note)c.append(el('p',i.note,'note'));
+   const rel=(i.related||[]).filter(x=>by[x]);if(rel.length){const q=el('p','関連: ','rel');rel.forEach(x=>{const l=el('a',by[x].name);l.href='#i'+x;q.append(l)});c.append(q)}
+   a.append(p,c);s.append(a)})});
+ if(location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
+}
+fetch('data.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{draw(d);setInterval(()=>draw(d),30000)})
+.catch(()=>m.append(el('p','館内の灯りがつきません。時間をおいて、もう一度お越しください。')));
+</script></body></html>

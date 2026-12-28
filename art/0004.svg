@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><title>盆にのせた水たまり</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eeb48a"/><stop offset=".45" stop-color="#a99bb0"/><stop offset="1" stop-color="#4d6690"/></linearGradient>
+<linearGradient id="tray" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b9824f"/><stop offset="1" stop-color="#7d4f2c"/></linearGradient>
+<clipPath id="pool"><path d="M92 142C128 116 178 128 214 122C262 114 312 122 330 152C344 176 362 190 350 222C338 256 300 252 274 276C244 302 196 298 164 286C132 274 92 282 66 250C42 220 62 166 92 142z"/></clipPath>
+</defs>
+<ellipse cx="200" cy="350" rx="165" ry="12" fill="#0b1c1a"/>
+<path d="M12 212v18c0 66 84 116 188 116s188-50 188-116v-18z" fill="#5f3a20"/>
+<ellipse cx="200" cy="212" rx="188" ry="116" fill="url(#tray)"/>
+<ellipse cx="200" cy="212" rx="176" ry="106" fill="#94633a"/>
+<path d="M44 168Q200 150 356 168M28 210Q200 196 372 210M44 262Q200 252 356 262M92 298Q200 290 308 298" fill="none" stroke="#7d4f2c" stroke-width="2"/>
+<g clip-path="url(#pool)">
+<rect x="40" y="110" width="320" height="195" fill="url(#sky)"/>
+<path d="M214 262q14-9 28 0q16-6 26 4h-66q2-6 12-4z" fill="#d9cfd6" fill-opacity=".55"/>
+<g fill="#e9dcc3"><rect x="84" y="110" width="44" height="76"/><rect x="134" y="110" width="42" height="88"/><rect x="182" y="110" width="48" height="70"/><rect x="236" y="110" width="40" height="92"/><rect x="284" y="110" width="46" height="74"/></g>
+<g fill="#39465a"><path d="M76 186h60l-14 22H90z"/><path d="M127 198h56l-13 24h-30z"/><path d="M175 180h62l-14 22h-34z"/><path d="M230 202h52l-12 23h-28z"/><path d="M277 184h60l-14 22h-32z"/></g>
+<g stroke="#66758a" stroke-width="1.5"><path d="M92 193h40M139 206h34M187 187h40M239 210h34M288 191h38"/></g>
+<g fill="#59616d"><rect x="98" y="158" width="16" height="15"/><rect x="198" y="152" width="16" height="15"/><rect x="248" y="170" width="16" height="16"/><rect x="299" y="156" width="16" height="15"/></g>
+<rect x="141" y="160" width="28" height="27" rx="6" fill="#ffd564" fill-opacity=".4"/>
+<rect x="146" y="165" width="18" height="17" fill="#ffd564"/><path d="M155 165v17M146 173.500h18" stroke="#a5682d" stroke-width="1.500"/>
+<path d="M280 110V258M268 246h24M271 237h18" stroke="#2c2f38" stroke-width="4" fill="none"/>
+<path d="M40 226Q160 224 268 246M292 246Q330 234 362 234" stroke="#2c2f38" stroke-width="1.500" fill="none"/>
+<g fill="none" stroke="#f3f6f4" stroke-opacity=".5" stroke-width="2"><ellipse cx="122" cy="248" rx="13" ry="5"/><ellipse cx="122" cy="248" rx="27" ry="11"/></g>
+</g>
+<path d="M92 142C128 116 178 128 214 122C262 114 312 122 330 152C344 176 362 190 350 222C338 256 300 252 274 276C244 302 196 298 164 286C132 274 92 282 66 250C42 220 62 166 92 142z" fill="none" stroke="#dcebe6" stroke-width="3" stroke-opacity=".8"/>
+<path d="M190 276q14-14 30-6q-12 14-30 6zM190 276l-8 4" fill="#c9793a" stroke="#8a4a22" stroke-width="1.500"/>
+</svg>
