@@ -3,46 +3,60 @@
 <title>なかった博物館</title><meta name="description" content="夜だけ開く、架空の収蔵品の博物館。すべて架空で、AIが制作しています。">
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--wall:#17332f;--rail:#2c4d47;--paper:#ebe6d6;--ink:#232622;--lamp:#efc562;--dim:#a9beb7}
-*{box-sizing:border-box}body{margin:0;background:var(--wall);color:var(--paper);font:400 16px/1.9 "Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif}
-a{color:inherit}main{max-width:980px;margin:auto;padding:0 20px 60px}
-header{max-width:980px;margin:auto;padding:44px 20px 30px}h1{font-size:clamp(30px,8vw,54px);font-weight:600;margin:0;line-height:1.3}
-header p{margin:8px 0 0;color:var(--dim)}h2{font-size:22px;font-weight:600;margin:52px 0 0;padding-bottom:8px;border-bottom:3px solid var(--rail)}
-.item{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:center;padding:36px 0;scroll-margin-top:16px}
-.item:nth-child(odd) .pic{order:2}.pic{background:radial-gradient(ellipse at 50% 20%,rgba(239,197,98,.20),transparent 68%)}
-.pic img{display:block;width:100%;max-width:400px;margin:auto}.away img{visibility:hidden}.away{outline:2px dashed var(--rail);outline-offset:-14px}
-.card{background:var(--paper);color:var(--ink);padding:22px 24px}.card h3{margin:0 0 4px;font-size:21px;line-height:1.5;font-weight:600}
-.card small{display:block;font-size:14px;color:#5a6058}.card p{margin:12px 0 0;overflow-wrap:anywhere}.note{border-top:1px solid #b9b39d;padding-top:10px;font-size:15px}
-.rel a{display:inline-block;padding:6px 10px 6px 0}.map{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:0;margin-top:24px}
-.map a,.map span{border:2px solid var(--dim);margin:-1px;min-height:96px;padding:12px;text-decoration:none;position:relative}
-.map a::after{content:"";position:absolute;bottom:-3px;left:40%;width:30px;height:4px;background:var(--wall);z-index:1}.map span{color:var(--dim)}
-a:focus-visible{outline:3px solid var(--lamp);outline-offset:3px}
-.shut{min-height:60vh;display:grid;place-content:center;justify-items:center;text-align:center}.sign{background:var(--paper);color:var(--ink);padding:14px 40px;font-size:30px;font-weight:600}
-footer{max-width:980px;margin:auto;padding:24px 20px 50px;color:var(--dim);font-size:14px}
-@media(max-width:680px){.item{grid-template-columns:minmax(0,1fr);gap:14px;padding:28px 0}.item:nth-child(odd) .pic{order:0}.pic img{max-width:300px}}
-</style></head><body>
-<header><h1>なかった博物館</h1><p id="hours">開館 十八時〜翌五時</p></header><main id="m"></main>
-<footer>架空の展示です。AIが制作しています。実在の人物、団体、出来事とは関係ありません。</footer>
+:root{--dark:#0b1b1a;--wall:#16302c;--paper:#ebe6d6;--ink:#232622;--lamp:#efc562;--dim:#9db5ae}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--wall);color:var(--paper);font:400 16px/1.95 "Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif}#m{overflow-x:clip}
+a{color:inherit}a:focus-visible{outline:3px solid var(--lamp);outline-offset:4px}h1,h2,h3{font-weight:600;margin:0}
+.hall{position:relative;min-height:100svh;background:linear-gradient(var(--dark) 55%,var(--wall));display:grid;grid-template-columns:1fr min(58vh,46vw) 1fr;align-items:center;padding:36px 5vw 60px;overflow:hidden}
+.hall h1{writing-mode:vertical-rl;font-size:clamp(30px,4.6vh,46px);letter-spacing:.22em;justify-self:end;align-self:start;grid-column:3;grid-row:1}
+.hall h1+p{position:absolute;left:5vw;top:36px;margin:0;color:var(--dim);font-size:15px;line-height:1.8}
+.lit{position:relative}.lit::before{content:"";position:absolute;inset:-32%;background:radial-gradient(ellipse closest-side,rgba(239,197,98,.26),rgba(239,197,98,.09) 52%,transparent);pointer-events:none}
+.lit img{position:relative;display:block;width:100%;height:auto}.hall .lit{grid-column:2;grid-row:1;animation:lamp 2.6s ease-out both}
+.tag{position:absolute;left:5vw;bottom:64px;max-width:250px;z-index:1}.tag small{display:block;color:var(--dim);font-size:14px}.tag a{font-size:21px;line-height:1.6;text-underline-offset:7px;text-decoration-thickness:1px}
+@keyframes lamp{0%,18%{opacity:0}22%{opacity:.5}26%{opacity:.12}100%{opacity:1}}
+.in{max-width:1160px;margin:auto;padding:70px 5vw 40px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:80px}
+nav{position:sticky;top:32px;align-self:start;max-height:calc(100vh - 64px);overflow:auto}nav svg{display:block;width:100%;height:auto}nav text{font:15px "Shippori Mincho","Yu Mincho",serif;fill:var(--paper)}nav a:hover text{fill:var(--lamp)}nav .no text{fill:var(--dim)}
+.room{padding-bottom:90px;scroll-margin-top:30px}.room>h2{font-size:30px;line-height:1.5}.room>h2+*{margin-top:44px}
+.item{margin:0 0 110px;scroll-margin-top:40px;display:grid;gap:26px}.item .lit{transition:opacity 1.4s}.off .lit{opacity:.13}
+.s0{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:end}.s1{grid-template-columns:minmax(0,1fr) minmax(0,.82fr);align-items:center}.s1 .lit{order:2}.s2{width:66%;margin-left:auto}.s2 .card{width:84%;margin-left:-16%}
+.card{position:relative;background:var(--paper);color:var(--ink);padding:20px 22px;box-shadow:0 10px 26px rgba(5,14,13,.35)}.card h3{font-size:20px;line-height:1.5}.card small{display:block;font-size:14px;color:#5a6058;line-height:1.7}
+.card p{margin:10px 0 0;font-size:16px;overflow-wrap:anywhere}.card .note{border-top:1px solid #bcb59e;padding-top:9px;font-size:15px}.rel a{display:inline-block;padding:5px 10px 5px 0}
+.away img{visibility:hidden}.away{aspect-ratio:1}.away::after{content:"貸出中";position:absolute;inset:0;display:grid;place-items:center;color:var(--dim);letter-spacing:.3em}
+.shut{min-height:100svh;background:var(--dark);display:grid;place-content:center;justify-items:center;text-align:center;padding:40px 24px}.shut h1{font-size:17px;font-weight:400;color:var(--dim);letter-spacing:.2em}
+.string{width:120px;height:62px;margin-top:40px}.sign{background:var(--paper);color:var(--ink);padding:18px 48px;font-size:32px;font-weight:600;letter-spacing:.14em;transform-origin:50% -60px;animation:sway 5s ease-in-out infinite alternate}@keyframes sway{from{rotate:-.7deg}to{rotate:.7deg}}
+.lost{margin-top:70px;max-width:24em}.lost small{color:var(--dim);font-size:14px}.lost p{margin:4px 0 0}footer{padding:30px 5vw 44px;color:var(--dim);font-size:14px;background:var(--dark)}
+@media(max-width:760px){.hall{grid-template-columns:minmax(0,1fr) auto;gap:14px;padding:30px 22px 150px}.hall .lit{grid-column:1/-1;grid-row:2;width:min(86vw,46svh);justify-self:center}.hall h1{grid-column:2;font-size:29px}.hall h1+p{left:22px;top:30px}.tag{left:22px;bottom:40px}
+.in{grid-template-columns:minmax(0,1fr);gap:64px;padding:50px 22px 20px}nav{position:static;max-height:none;width:min(300px,100%)}.s0,.s1{grid-template-columns:minmax(0,1fr)}.s1 .lit{order:0;width:78%}.s0 .card{width:88%;margin:-10px 0 0 auto}.s2{width:86%}.s2 .card{width:100%;margin-left:-16%}.item{margin-bottom:84px}.room{padding-bottom:40px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.off .lit{opacity:1}}
+</style></head><body><div id="m"></div><footer>架空の展示です。AIが制作しています。実在の人物、団体、出来事とは関係ありません。</footer>
 <script>
-const m=document.getElementById('m');
+const m=document.getElementById('m'),N='http://www.w3.org/2000/svg';
 const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
-let shown='';
+const sv=(t,a,...k)=>{const e=document.createElementNS(N,t);for(const i in a)e.setAttribute(i,a[i]);e.append(...k);return e};
+function pic(i,eager){const o=i.status==='貸出中',p=el('div',null,'lit'+(o?' away':'')),g=el('img');g.src='art/'+i.id+'.svg';g.alt=o?'':i.name;g.width=g.height=400;if(!eager)g.loading='lazy';p.append(g);return p}
+// 館内図: 廊下をはさんで左右に部屋を足していく。入口のない部屋には、切れ目を描かない
+function plan(rooms){const H=[104,78,86,116,80,96],y=[10,40],s=sv('svg',{role:'group','aria-label':'館内図'}),L='var(--dim)';
+ rooms.forEach((r,i)=>{const k=i%2,h=H[i%6],x=k?186:4,t=y[k],w=110,g=sv('g',{});y[k]+=h;
+ g.append(sv('rect',{x,y:t,width:w,height:h,fill:'transparent',stroke:L,'stroke-width':3}),sv('text',{x:x+w/2,y:t+h/2+5,'text-anchor':'middle'},r.name.length>7?r.name.slice(0,6)+'…':r.name));
+ if(r.entrance){g.append(sv('line',{x1:k?x:x+w,x2:k?x:x+w,y1:t+h-36,y2:t+h-12,stroke:'var(--wall)','stroke-width':6}));const a=sv('a',{href:'#'+r.id},g);s.append(a)}else{g.setAttribute('class','no');s.append(g)}
+ r._x=k?x-16:x+w+16;r._y=t+h-24});
+ const b=Math.max(...y)+26;s.append(sv('path',{d:`M114 10H186M114 ${y[0]}V${b}M186 ${y[1]}V${b}M186 10V40`,stroke:L,'stroke-width':3,fill:'none'}),sv('text',{x:150,y:b+20,'text-anchor':'middle'},'入口'));
+ const d=sv('circle',{r:6,cx:150,cy:b-8,fill:'var(--lamp)',style:'transition:cx .8s,cy .8s'});s.append(d);s.setAttribute('viewBox',`0 0 300 ${b+30}`);return[s,d]}
+let shown='',ob;
 function draw(d){
- const h=new Date().getHours(),open=!d.closed&&(d.preview||h>=18||h<5),k=d.closed?'c':open?'o':'d';
- if(k===shown)return;shown=k;m.replaceChildren();
- if(!open){const s=el('div',null,'shut');s.append(el('div',d.closed?'閉館しました':'準備中','sign'));
-  const l=d.lost&&d.lost[d.lost.length-1];if(!d.closed&&l)s.append(el('p','昨夜の忘れ物'),el('strong',l.name),el('p',l.text));m.append(s);return}
- const by={};d.items.forEach(i=>by[i.id]=i);
- m.append(el('h2','館内図'));const map=el('div',null,'map');
- d.rooms.forEach(r=>{const a=el(r.entrance?'a':'span',r.name);if(r.entrance)a.href='#'+r.id;map.append(a)});m.append(map);
- d.rooms.filter(r=>r.entrance).forEach(r=>{const s=el('section');const t=el('h2',r.name);t.id=r.id;m.append(t,s);
+ const h=new Date().getHours(),open=!d.closed&&(d.preview||h>=18||h<5),k=d.closed?'c':open?'o':'d';if(k===shown)return;shown=k;if(ob)ob.forEach(o=>o.disconnect());m.replaceChildren();
+ if(!open){const s=el('main',null,'shut'),st=sv('svg',{viewBox:'0 0 120 62',class:'string','aria-hidden':'true'},sv('path',{d:'M8 62L60 4L112 62',stroke:'var(--dim)','stroke-width':1.5,fill:'none'}));
+  s.append(el('h1','なかった博物館'),st,el('div',d.closed?'閉館しました':'準備中','sign'));const l=d.lost&&d.lost[d.lost.length-1];
+  if(!d.closed){const b=el('div',null,'lost');if(l)b.append(el('small','昨夜の忘れ物'),el('p',l.name),el('small',l.text));b.append(el('p','開館は十八時です'));s.append(b)}m.append(s);return}
+ const by={};d.items.forEach(i=>by[i.id]=i);const top=[...d.items].reverse().find(i=>i.status!=='貸出中');
+ const hall=el('header',null,'hall');hall.append(el('h1','なかった博物館'),el('p','十八時に開き、五時に閉まります'));
+ if(top){const t=el('div',null,'tag'),a=el('a',top.name);a.href='#i'+top.id;t.append(el('small','新しく入ったもの'),a);hall.append(pic(top,1),t)}m.append(hall);
+ const w=el('div',null,'in'),n=el('nav'),g=el('main'),[map,dot]=plan(d.rooms);n.append(map);w.append(n,g);m.append(w);
+ let c=0;d.rooms.filter(r=>r.entrance).forEach(r=>{const s=el('section',null,'room');s.id=r.id;s.append(el('h2',r.name));
   const its=d.items.filter(i=>i.room===r.id).reverse();if(!its.length)s.append(el('p','展示替え中です。'));
-  its.forEach(i=>{const a=el('article',null,'item');a.id='i'+i.id;const out=i.status==='貸出中';
-   const p=el('div',null,'pic'+(out?' away':'')),g=el('img');g.src='art/'+i.id+'.svg';g.alt=out?'':i.name;g.width=g.height=400;g.loading='lazy';p.append(g);
-   const c=el('div',null,'card');c.append(el('h3',i.name),el('small',i.place+'、'+i.era));if(out)c.append(el('small','貸出中'));c.append(el('p',i.text));
-   if(i.note)c.append(el('p',i.note,'note'));
-   const rel=(i.related||[]).filter(x=>by[x]);if(rel.length){const q=el('p','関連: ','rel');rel.forEach(x=>{const l=el('a',by[x].name);l.href='#i'+x;q.append(l)});c.append(q)}
-   a.append(p,c);s.append(a)})});
+  its.forEach(i=>{const a=el('article',null,'item off s'+(c++%3));a.id='i'+i.id;const q=el('div',null,'card');q.append(el('h3',i.name),el('small',i.place),el('small',i.era),el('p',i.text));if(i.note)q.append(el('p',i.note,'note'));
+   const rel=(i.related||[]).filter(x=>by[x]);if(rel.length){const p=el('p','関連: ','rel');rel.forEach(x=>{const l=el('a',by[x].name);l.href='#i'+x;p.append(l)});q.append(p)}a.append(pic(i),q);s.append(a)});g.append(s)});
+ const lamp=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.remove('off');lamp.unobserve(x.target)}}),{rootMargin:'0px 0px -22% 0px'});document.querySelectorAll('.item').forEach(x=>lamp.observe(x));
+ const here=new IntersectionObserver(e=>e.forEach(x=>{const r=d.rooms.find(r=>r.id===x.target.id);if(x.isIntersecting){dot.setAttribute('cx',r._x);dot.setAttribute('cy',r._y)}}),{rootMargin:'-45% 0px -50% 0px'});document.querySelectorAll('.room').forEach(x=>here.observe(x));ob=[lamp,here];
  if(location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
 }
 fetch('data.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{draw(d);setInterval(()=>draw(d),30000)})
