@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><title>湯気の出ている換気扇</title>
+<defs>
+<radialGradient id="room" cx=".5" cy=".2" r=".9"><stop offset="0" stop-color="#fff0b8"/><stop offset=".5" stop-color="#f3bd62"/><stop offset="1" stop-color="#b8692f"/></radialGradient>
+<linearGradient id="case" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3e0d2"/><stop offset="1" stop-color="#a9a695"/></linearGradient>
+<linearGradient id="steam" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#f6f2e6" stop-opacity=".75"/><stop offset="1" stop-color="#f6f2e6" stop-opacity="0"/></linearGradient>
+<clipPath id="hole"><circle cx="200" cy="240" r="84"/></clipPath>
+</defs>
+<path d="M150 134C122 104 176 88 152 56C142 40 150 24 160 10C162 32 186 44 182 70C178 96 160 106 176 134z" fill="url(#steam)"/>
+<path d="M206 134C186 100 236 84 214 46C206 30 212 14 220 2C224 28 250 42 244 72C238 98 220 108 234 134z" fill="url(#steam)"/>
+<path d="M258 134C248 112 280 102 268 78C264 68 268 58 274 50C278 68 294 78 290 96C286 112 274 118 280 134z" fill="url(#steam)"/>
+<path d="M296 322C322 326 330 340 322 354C314 368 300 362 304 350C310 336 336 346 336 368" fill="none" stroke="#2b2d2c" stroke-width="5" stroke-linecap="round"/>
+<path d="M327 367h18v14q0 5-5 5h-8q-5 0-5-5z" fill="#3a3d3b"/>
+<path d="M332 386v10M340 386v10" stroke="#d8c98e" stroke-width="3"/>
+<rect x="98" y="138" width="204" height="204" rx="8" fill="url(#case)" stroke="#77756a" stroke-width="3"/>
+<path d="M88 146L104 126H296L312 146z" fill="#c9c6b6" stroke="#77756a" stroke-width="3" stroke-linejoin="round"/>
+<g fill="#77756a"><circle cx="112" cy="160" r="4"/><circle cx="288" cy="160" r="4"/><circle cx="112" cy="328" r="4"/><circle cx="288" cy="328" r="4"/></g>
+<path d="M109 160h6M285 163l6-6M112 325v6M286 326l4 4" stroke="#e3e0d2" stroke-width="1.500"/>
+<circle cx="200" cy="240" r="91" fill="#77756a"/>
+<g clip-path="url(#hole)">
+<rect x="116" y="156" width="168" height="168" fill="url(#room)"/>
+<path d="M200 156v18" stroke="#5a3a22" stroke-width="3"/>
+<path d="M180 190q4-18 20-18t20 18z" fill="#5f8a78"/>
+<circle cx="200" cy="192" r="7" fill="#fffbe2"/>
+<path d="M116 208h50M130 208v8M146 208v8" stroke="#6b4123" stroke-width="3"/>
+<path d="M130 216v26M146 216v18" stroke="#7a5030" stroke-width="3"/><path d="M123 242h14q0 10-7 10t-7-10z" fill="#7a5030"/><rect x="141" y="232" width="10" height="16" rx="2" fill="#7a5030"/>
+<rect x="116" y="308" width="168" height="20" fill="#6b4123"/>
+<path d="M170 280h60v20q0 8-8 8h-44q-8 0-8-8z" fill="#b5473a"/>
+<path d="M162 287h9M229 287h9" stroke="#7d2b22" stroke-width="5" stroke-linecap="round"/>
+<path d="M167 280q6-11 33-11t33 11z" fill="#cf6350"/><circle cx="200" cy="267" r="4" fill="#5a2a20"/>
+<path d="M238 308q2-9 14-10l26-3v13z" fill="#fbf8ea"/>
+<path d="M262 297l16-30M264 297l4-32M266 298l20-20" stroke="#4f8446" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g fill="#4c5553" fill-opacity=".72" stroke="#2f3635" stroke-width="1.500">
+<path transform="translate(200 240) rotate(45)" d="M0 0C-26-18-32-62-10-78C12-80 20-40 0 0z"/>
+<path transform="translate(200 240) rotate(135)" d="M0 0C-26-18-32-62-10-78C12-80 20-40 0 0z"/>
+<path transform="translate(200 240) rotate(225)" d="M0 0C-26-18-32-62-10-78C12-80 20-40 0 0z"/>
+<path transform="translate(200 240) rotate(315)" d="M0 0C-26-18-32-62-10-78C12-80 20-40 0 0z"/>
+</g>
+<circle cx="200" cy="240" r="15" fill="#8d8b7e" stroke="#2f3635" stroke-width="2"/><circle cx="196" cy="236" r="4" fill="#dedbcb"/>
+<g fill="none" stroke="#e9e6d8" stroke-width="2" stroke-opacity=".75"><circle cx="200" cy="240" r="84"/><circle cx="200" cy="240" r="58"/><circle cx="200" cy="240" r="32"/></g>
+<path d="M130 342v13q0 5 3 5t3-5v-13zM160 342v24q0 5 3 5t3-5v-24zM218 342v9q0 4 3 4t3-4v-9z" fill="#9a6a2c"/>
+</svg>
