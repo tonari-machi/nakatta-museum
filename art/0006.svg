@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><title>糸の張った糸電話</title>
+<defs>
+<linearGradient id="side" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf7ea"/><stop offset=".55" stop-color="#ece4cf"/><stop offset="1" stop-color="#b9ae93"/></linearGradient>
+<radialGradient id="inside" cx=".72" cy=".45" r=".75"><stop offset="0" stop-color="#7d735d"/><stop offset=".6" stop-color="#b3a88d"/><stop offset="1" stop-color="#ddd3ba"/></radialGradient>
+</defs>
+<g transform="translate(105 285) rotate(-38) scale(1.2)">
+<path d="M136 0H284" stroke="#f4ecd6" stroke-width="2.600"/>
+<path d="M140 .8H284" stroke="#b7a57c" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M283 0L297-4M283 0L300 0M283 0L296 4" stroke="#f4ecd6" stroke-width="1.200" stroke-linecap="round"/>
+<path d="M158-7Q180-11 202-7M158 7Q180 11 202 7" fill="none" stroke="#f4ecd6" stroke-width="1" stroke-opacity=".45" stroke-linecap="round"/>
+<path d="M0-70L110-48A30 48 0 0 1 110 48L0 70z" fill="url(#side)" stroke="#8b8169" stroke-width="1.500" stroke-linejoin="round"/>
+<path d="M104-49A30 48 0 0 1 104 49" fill="none" stroke="#a4997e" stroke-width="1.500"/>
+<g fill="none" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(98 39) rotate(-90) scale(.65 .9)"><path d="M-9 0V-15H9V0z" stroke="#4d6f8c"/><path d="M-13-15L0-27L13-15z" stroke="#4d6f8c"/></g>
+<g transform="translate(110 21) rotate(-90) scale(.85 1)"><path d="M-9 0V-15H9V0z" stroke="#b5523f"/><path d="M-13-15L0-27L13-15z" stroke="#b5523f"/><rect x="-4" y="-11" width="8" height="7" fill="#f2b632" stroke="#f2b632"/></g>
+<g transform="translate(114 0) rotate(-90) scale(.9 1)"><path d="M-9 0V-15H9V0z" stroke="#547a4c"/><path d="M-13-15L0-27L13-15z" stroke="#547a4c"/></g>
+<g transform="translate(110 -21) rotate(-90) scale(.85 1)"><path d="M-9 0V-15H9V0z" stroke="#7a5a86"/><path d="M-13-15L0-27L13-15z" stroke="#7a5a86"/></g>
+<g transform="translate(98 -39) rotate(-90) scale(.65 .9)"><path d="M-9 0V-15H9V0z" stroke="#4d6f8c"/><path d="M-13-15L0-27L13-15z" stroke="#4d6f8c"/></g>
+</g>
+<ellipse cx="0" cy="0" rx="44" ry="70" fill="#fffdf3" stroke="#8b8169" stroke-width="1.500"/>
+<ellipse cx="1" cy="0" rx="38" ry="63" fill="url(#inside)"/>
+</g>
+<path d="M299 133C293 144 296 152 299 164C303 152 305 144 299 133" fill="none" stroke="#c9a25c" stroke-width="1.800"/>
+<path d="M291 158H307L314 167V216H284V167z" fill="#ead9ae" stroke="#94783f" stroke-width="1.500" stroke-linejoin="round"/>
+<circle cx="299" cy="167" r="3.500" fill="#6d5930"/>
+<path d="M290 184H308M290 194H308M290 204H300" stroke="#a88f5a" stroke-width="1.500"/>
+</svg>
