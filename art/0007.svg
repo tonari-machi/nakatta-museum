@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><title>改札鋏と、皿に集めた切り屑</title>
+<defs>
+<linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1f2ec"/><stop offset=".5" stop-color="#b9beb9"/><stop offset="1" stop-color="#7d8583"/></linearGradient>
+<linearGradient id="steel2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d5d9d3"/><stop offset="1" stop-color="#858d8a"/></linearGradient>
+<radialGradient id="dish" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#4a4f55"/><stop offset=".85" stop-color="#3b4046"/><stop offset="1" stop-color="#25292e"/></radialGradient>
+</defs>
+<g transform="translate(6 14) rotate(-7 200 100)" stroke-linejoin="round">
+<path d="M196 88C236 92 236 110 196 113" fill="none" stroke="#c8a657" stroke-width="5" stroke-linecap="round"/>
+<path d="M48 112H100C118 112 122 96 140 88C190 62 260 52 338 58Q350 60 348 70Q346 78 334 76C262 70 200 82 156 108C140 122 120 130 100 130H48Q42 130 42 121Q42 112 48 112z" fill="url(#steel2)" stroke="#4d5553" stroke-width="2"/>
+<path d="M60 88h18v14h-18z" fill="#6a7270" stroke="#3c4341" stroke-width="1.500"/>
+<path d="M56 108h26v5h-26z" fill="#3c4341"/>
+<path d="M48 88H100C118 88 122 104 140 112C190 138 260 148 338 142Q350 140 348 130Q346 122 334 124C262 130 200 118 156 92C140 78 120 70 100 70H48Q42 70 42 79Q42 88 48 88z" fill="url(#steel)" stroke="#4d5553" stroke-width="2"/>
+<path d="M52 75H100C116 76 130 82 144 92" fill="none" stroke="#fff" stroke-width="2.500" stroke-opacity=".7" stroke-linecap="round"/>
+<path d="M232 66C262 62 292 61 322 64" fill="none" stroke="#fff" stroke-width="4" stroke-opacity=".75" stroke-linecap="round"/>
+<circle cx="146" cy="100" r="12" fill="#d9c17c" stroke="#6b5a2c" stroke-width="2"/>
+<path d="M139 104L153 96" stroke="#6b5a2c" stroke-width="3" stroke-linecap="round"/>
+<circle cx="356" cy="136" r="9" fill="none" stroke="#c8a657" stroke-width="3"/>
+</g>
+<circle cx="205" cy="286" r="98" fill="#a9aeae" stroke="#5a6160" stroke-width="2"/>
+<circle cx="205" cy="286" r="93" fill="none" stroke="#eceee8" stroke-width="2" stroke-opacity=".8"/>
+<circle cx="205" cy="286" r="87" fill="url(#dish)"/>
+<g stroke="#6f6243" stroke-width="1" stroke-linejoin="round">
+<path fill="#ecdcae" d="M170 222l7-7 7 7v9h-14zM210 221l7-7 7 7v9h-14zM152 240l7-7 7 7v9h-14zM193 239l7-7 7 7v9h-14zM234 241l7-7 7 7v9h-14zM158 258l7-7 7 7v9h-14zM199 256l7-7 7 7v9h-14zM240 258l7-7 7 7v9h-14zM130 275l7-7 7 7v9h-14zM170 276l7-7 7 7v9h-14zM211 274l7-7 7 7v9h-14zM252 276l7-7 7 7v9h-14z"/>
+<path fill="#e3b9a4" d="M189 223l7-7 7 7v9h-14zM173 241l7-7 7 7v9h-14zM138 257l7-7 7 7v9h-14zM221 259l7-7 7 7v9h-14zM192 277l7-7 7 7v9h-14zM268 274l7-7 7 7v9h-14zM154 294l7-7 7 7v9h-14zM236 295l7-7 7 7v9h-14zM179 312l7-7 7 7v9h-14zM259 311l7-7 7 7v9h-14zM212 330l7-7 7 7v9h-14zM168 347l7-7 7 7v9h-14z"/>
+<path fill="#f7efd6" d="M229 223l7-7 7 7v9h-14zM212 242l7-7 7 7v9h-14zM180 259l7-7 7 7v9h-14zM259 257l7-7 7 7v9h-14zM151 277l7-7 7 7v9h-14zM231 277l7-7 7 7v9h-14zM134 293l7-7 7 7v9h-14zM195 293l7-7 7 7v9h-14zM258 294l7-7 7 7v9h-14zM157 311l7-7 7 7v9h-14zM220 311l7-7 7 7v9h-14zM150 329l7-7 7 7v9h-14zM190 328l7-7 7 7v9h-14zM250 329l7-7 7 7v9h-14zM208 346l7-7 7 7v9h-14z"/>
+<path fill="#b9cbb4" d="M175 295l7-7 7 7v9h-14zM216 294l7-7 7 7v9h-14zM138 312l7-7 7 7v9h-14zM200 313l7-7 7 7v9h-14zM241 312l7-7 7 7v9h-14zM171 330l7-7 7 7v9h-14zM232 329l7-7 7 7v9h-14zM187 348l7-7 7 7v9h-14zM226 347l7-7 7 7v9h-14z"/>
+<path fill="#f7efd6" d="M322 338l7-7 7 7v9h-14zM345 362l7-7 7 7v9h-14z"/>
+<path fill="#e3b9a4" d="M72 352l7-7 7 7v9h-14z"/>
+</g>
+<path d="M155 278h6v5h-6z" fill="#e9a21f"/>
+</svg>
