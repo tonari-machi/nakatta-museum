@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><title>日なたのある座布団</title>
+<defs>
+<linearGradient id="top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7f352f"/><stop offset="1" stop-color="#97423a"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#843830"/><stop offset="1" stop-color="#4d1f1c"/></linearGradient>
+<radialGradient id="dent" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#4a1c1a" stop-opacity=".75"/><stop offset=".7" stop-color="#4a1c1a" stop-opacity=".4"/><stop offset="1" stop-color="#4a1c1a" stop-opacity="0"/></radialGradient>
+<clipPath id="face"><path d="M100 150Q200 136 305 145Q322 215 355 292Q200 318 48 298Q84 220 100 150z"/></clipPath>
+</defs>
+<ellipse cx="202" cy="336" rx="168" ry="14" fill="#0b1c1a"/>
+<g fill="none" stroke="#e0c48a" stroke-width="2.500" stroke-linecap="round">
+<path d="M50 310L26 322M50 311L30 331M51 312L38 337"/>
+<path d="M354 306L378 317M354 307L375 327M353 309L367 334"/>
+<path d="M101 150L86 142M101 149L91 136"/>
+<path d="M304 145L319 136M304 144L313 131"/>
+</g>
+<path d="M48 298Q200 318 355 292Q364 312 348 322Q200 350 58 328Q38 316 48 298z" fill="url(#edge)"/>
+<path d="M100 150Q200 136 305 145Q322 215 355 292Q200 318 48 298Q84 220 100 150z" fill="url(#top)" stroke="#5c2622" stroke-width="2" stroke-linejoin="round"/>
+<g clip-path="url(#face)">
+<g transform="matrix(1 -.04 .35 .85 96 168)">
+<path fill="#f8c67c" d="M0 0h31v50H0zM35 0h31v50H35zM70 0h31v50H70zM105 0h31v50H105zM140 0h31v50H140zM0 54h31v56H0zM35 54h31v56H35zM70 54h31v56H70zM105 54h31v56H105zM140 54h31v56H140z"/>
+<g fill="#8b3b34" stroke="#8b3b34">
+<path stroke="none" d="M44 17Q42 34 50 47Q58 34 56 17Q50 13 44 17z"/>
+<path fill="none" stroke-width="2" stroke-linecap="round" d="M50 0V16M50 16L44 7M50 16L56 7"/>
+<path stroke="none" d="M76 110C66 90 72 68 84 58C79 51 79 43 81 38L79 22L90 31Q97 29 104 31L115 22L113 38C115 43 115 51 110 58C122 68 128 90 118 110z"/>
+<path fill="none" stroke-width="7" stroke-linecap="round" d="M114 106C138 108 145 95 137 84"/>
+</g>
+</g>
+<ellipse cx="231" cy="260" rx="46" ry="14" fill="url(#dent)"/>
+<path d="M188 264Q231 284 274 260" fill="none" stroke="#c9776a" stroke-width="2" stroke-opacity=".7" stroke-linecap="round"/>
+<path d="M129 138L92 312M159 138L136 312M188 138L180 312M217 138L223 312M246 138L267 312M276 138L311 312" fill="none" stroke="#3f1614" stroke-width="2" stroke-opacity=".28"/>
+<path d="M215 257q5-4 9 0M238 262q5 3 9-1M226 264q3-3 7-1" fill="none" stroke="#f6ead0" stroke-width="1.200" stroke-linecap="round"/>
+</g>
+<path d="M50 299Q200 319 353 293" fill="none" stroke="#d18a7b" stroke-width="2" stroke-opacity=".6" stroke-linecap="round"/>
+</svg>
