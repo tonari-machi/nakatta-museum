@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><title>判を押す欄のある回覧板</title>
+<defs>
+<linearGradient id="board" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b98a52"/><stop offset="1" stop-color="#94683a"/></linearGradient>
+<linearGradient id="clip" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9dcd6"/><stop offset="1" stop-color="#8b938f"/></linearGradient>
+</defs>
+<path d="M155 68L160 20L165 68" fill="none" stroke="#e8dcc0" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="160" cy="20" r="5" fill="#c9cdc8"/>
+<path d="M110 74C70 40 24 50 22 150" fill="none" stroke="#e8dcc0" stroke-width="2"/>
+<g transform="translate(22 150) rotate(90)">
+<path d="M0-4H58V4H0z" fill="#c8553d"/><path d="M58-4L72 0L58 4z" fill="#ecd3a4"/><path d="M67-1.500L72 0L67 1.500z" fill="#2b2b2b"/>
+</g>
+<rect x="40" y="54" width="240" height="298" rx="5" fill="url(#board)" stroke="#5e3f20" stroke-width="2"/>
+<path d="M40 82V59Q40 54 45 54H68zM280 82V59Q280 54 275 54H252zM40 324V347Q40 352 45 352H68zM280 324V347Q280 352 275 352H252z" fill="#3c2c22"/>
+<path d="M54 86H280V338H54z" fill="#f3ecd8"/>
+<path d="M54 338H280" stroke="#c9bb97" stroke-width="2"/>
+<rect x="108" y="62" width="104" height="32" rx="5" fill="url(#clip)" stroke="#59615d" stroke-width="2"/>
+<path d="M118 84H202" stroke="#59615d" stroke-width="2"/>
+<circle cx="160" cy="72" r="5" fill="#59615d"/>
+<path d="M92 112H242" stroke="#2f3a3a" stroke-width="9"/>
+<path d="M70 130H264M70 140H224" stroke="#8d8f84" stroke-width="3"/>
+<g stroke="#3b3a34" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round">
+<path d="M88 184H156Q154 206 142 212Q142 220 152 232H92Q102 220 102 212Q90 206 88 184z" fill="#cda36a"/>
+<ellipse cx="122" cy="184" rx="34" ry="8" fill="#a77b45"/>
+<path d="M98 183Q104 168 120 171Q140 166 147 183Q122 192 98 183z" fill="#fffdf6"/>
+<path d="M134 158L196 176L194 182L132 164z" fill="#dcb780"/>
+<path d="M118 147L138 151L133 178L113 174z" fill="#dcb780"/>
+</g>
+<g fill="none" stroke="#6d6f70" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round">
+<path d="M212 164l7-2m-4-3l-1 10m9-8q7-2 5 5t-6 4m14-10v9m4-10q6 2 2 6m6-5l6-1m-3-3v11"/>
+<path d="M214 183q4-5 7 0t7 0m4-3l5 6m0-6l-5 6m10-7v8m4-8q7 0 3 7m7-7q-4 4 0 8"/>
+<path d="M212 218Q212 204 226 204T240 218Q226 223 212 218zM244 218Q244 205 256 205T268 218Q256 223 244 218z"/>
+</g>
+<path d="M70 250H280M70 268H280M70 312H280M70 250V312M112 250V312M154 250V312M196 250V312M238 250V312" fill="none" stroke="#3b3a34" stroke-width="2"/>
+<path d="M280 250H364V312H280M280 268H364M322 250V312" fill="none" stroke="#f3ecd8" stroke-width="2"/>
+<g stroke="#3b3a34" stroke-width="2" stroke-linecap="round">
+<path d="M80 257H102M84 262H98M122 257H144M126 262H138M165 257H185M169 262H183M206 257H228M210 262H222M248 257H270M250 262H266"/>
+</g>
+<path d="M288 258q3-4 5 0t5 0m4-3v8m3-7q6 1 2 6m5-6l3 6" fill="none" stroke="#c6c9c4" stroke-width="1.600" stroke-linecap="round"/>
+<g fill="none" stroke="#c73a2e" stroke-width="2.200" stroke-linecap="round">
+<circle cx="91" cy="290" r="14"/><path d="M84 285H98M91 280V300M85 294H97"/>
+<circle cx="175" cy="291" r="14"/><path d="M168 284V298M175 281V301M182 284V298"/>
+<g transform="rotate(-14 217 289)"><circle cx="217" cy="289" r="14"/><path d="M210 283H224V295H210zM217 283V295M210 289H224"/></g>
+<circle cx="259" cy="290" r="14"/><path d="M252 285H266M259 285L252 299M259 285L266 299"/>
+</g>
+<g fill="#c73a2e">
+<path d="M133 288C140 288 145 296 142 300C139 303 136 300 133 300S127 303 124 300C121 296 126 288 133 288z"/>
+<ellipse cx="121" cy="289" rx="3" ry="4.500" transform="rotate(-25 121 289)"/><ellipse cx="129" cy="281" rx="3" ry="4.800" transform="rotate(-8 129 281)"/><ellipse cx="138" cy="281" rx="3" ry="4.800" transform="rotate(8 138 281)"/><ellipse cx="145" cy="289" rx="3" ry="4.500" transform="rotate(25 145 289)"/>
+</g>
+<g fill="none" stroke="#ee5a48" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="301" cy="290" r="14"/><path d="M292 286L301 280L310 286zM295 287V297M301 287V297M307 287V297M292 298H310"/>
+</g>
+</svg>
